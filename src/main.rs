@@ -1,9 +1,10 @@
+// importing the necessary things
 use std::io::{ErrorKind, Read, Write};
 use std::net::{TcpListener, TcpStream};
 use std::sync::mpsc;
 use std::thread;
 
-const LOCAL: &str = "127.0.0.1:6000";
+const LOCAL: &str = "127.0.0.1:6000"; // port 
 const MSG_SIZE: usize = 32;
 
 
